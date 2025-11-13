@@ -1,0 +1,20 @@
+{
+	"servers": {
+		"shadcn": {
+			"type": "stdio",
+			"command": "npx",
+			"args": [
+				"shadcn@3.5.0",
+				"mcp"
+			],
+			"env": {}
+		}
+	},
+	"inputs": [
+		{
+			"id": "command",
+			"type": "promptString",
+			"description": "Shadcn Command"
+		}
+	]
+}
